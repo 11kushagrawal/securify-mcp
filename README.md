@@ -51,6 +51,24 @@ qwen mcp add -t http securify https://secfy.intechygence.workers.dev/mcp
 
 If you do not see the option, your plan or workspace may not allow custom servers.
 
+## Add it to DeepSeek
+
+These steps are for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), DeepSeek's own agent app. Add this to the end of `~/.dsh/cordis.patch.yml`, or create the file if it is not there:
+
+```yaml
+- insert:
+    - id: securify
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: securify
+        transport: streamable-http
+        url: https://secfy.intechygence.workers.dev/mcp
+```
+
+Then restart DeepSeek Harness. It is a preview, so this step may change.
+
+This does not work in the DeepSeek chat website. If you use a DeepSeek model inside Claude Code or Codex, follow the steps for that app.
+
 ## If your app asks for a command
 
 First look for a type setting. Choose HTTP, Streamable HTTP, or Remote, and paste the address. No command is needed then.

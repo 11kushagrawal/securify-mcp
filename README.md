@@ -6,16 +6,23 @@ Free, with no account. The address is `https://secfy.intechygence.workers.dev/mc
 
 ## Add it with a button
 
-[![Add to Claude](https://img.shields.io/badge/Add%20to%20Claude-0a756c?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Securify&connectorUrl=https%3A%2F%2Fsecfy.intechygence.workers.dev%2Fmcp) [![Add to Cursor](https://img.shields.io/badge/Add%20to%20Cursor-0a756c?style=for-the-badge)](https://secfy.intechygence.workers.dev/add/cursor) [![Add to VS Code](https://img.shields.io/badge/Add%20to%20VS%20Code-0a756c?style=for-the-badge)](https://vscode.dev/redirect/mcp/install?name=securify&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsecfy.intechygence.workers.dev%2Fmcp%22%7D)
+[![Add to Claude](https://img.shields.io/badge/Add%20to%20Claude-0a756c?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Securify&connectorUrl=https%3A%2F%2Fsecfy.intechygence.workers.dev%2Fmcp) [![Add to Cursor](https://img.shields.io/badge/Add%20to%20Cursor-0a756c?style=for-the-badge)](https://secfy.intechygence.workers.dev/add/cursor) [![Add to VS Code](https://img.shields.io/badge/Add%20to%20VS%20Code-0a756c?style=for-the-badge)](https://secfy.intechygence.workers.dev/add/vscode) [![Add to Codex](https://img.shields.io/badge/Add%20to%20Codex-0a756c?style=for-the-badge)](https://secfy.intechygence.workers.dev/add/codex)
 
-Your app asks you to confirm. Cursor is now called Grok Build, and the same button works for it. The VS Code button adds Securify for GitHub Copilot.
+No terminal needed. Each button opens the app, and you confirm there. If nothing opens, that app is not installed on this computer.
+
+- **Claude** covers the website, the desktop app, and Claude Code when you sign in with the same account. Press Add, and choose No sign-in if it asks. The free plan allows one custom connector. On Team and Enterprise plans, an owner adds it.
+- **Cursor** is now called Grok Build. The same button works for it.
+- **VS Code** adds Securify for GitHub Copilot. Press Install.
+- **Codex** opens the Codex app with a message ready. Press send, and approve the change when it asks.
 
 ## Add it in a terminal
+
+Use these only for the terminal versions. If it says "command not found", that tool is not installed on this computer.
 
 **Claude Code**
 
 ```bash
-claude mcp add --transport http securify https://secfy.intechygence.workers.dev/mcp
+claude mcp add -s user --transport http securify https://secfy.intechygence.workers.dev/mcp
 ```
 
 **Codex**
